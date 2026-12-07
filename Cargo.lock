@@ -156,7 +156,7 @@ dependencies = [
  "nom",
  "num-traits",
  "rusticata-macros",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "time",
 ]
 
@@ -576,7 +576,7 @@ version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0fa961b519f0b462e3a3b4a34b64d119eeaca1d59af726fe450bbba07a9fc0a1"
 dependencies = [
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
 ]
 
 [[package]]
@@ -1016,7 +1016,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c54e03a951783e8b327515db3f2a2fd0e3bed362a96b066f341ce66ed49b4ead"
 dependencies = [
  "data-encoding",
- "syn 3.0.5",
+ "syn 2.0.119",
 ]
 
 [[package]]
@@ -1525,7 +1525,7 @@ dependencies = [
  "ipnet",
  "jni",
  "rand 0.10.4",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "tinyvec",
  "tokio",
  "tracing",
@@ -1546,7 +1546,7 @@ dependencies = [
  "prefix-trie",
  "rand 0.10.4",
  "ring",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "tinyvec",
  "tracing",
  "url",
@@ -1573,7 +1573,7 @@ dependencies = [
  "resolv-conf",
  "smallvec",
  "system-configuration",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "tokio",
  "tracing",
 ]
@@ -1955,7 +1955,7 @@ dependencies = [
  "jni-sys",
  "log",
  "simd_cesu8",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "walkdir",
  "windows-link",
 ]
@@ -2063,7 +2063,7 @@ dependencies = [
  "multiaddr",
  "pin-project",
  "rw-stream-sink",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
 ]
 
 [[package]]
@@ -2107,7 +2107,7 @@ dependencies = [
  "prost",
  "rand 0.10.4",
  "rw-stream-sink",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "tracing",
  "unsigned-varint",
  "web-time",
@@ -2147,7 +2147,7 @@ dependencies = [
  "prost-codec",
  "rand 0.10.4",
  "smallvec",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "tracing",
 ]
 
@@ -2164,7 +2164,7 @@ dependencies = [
  "prost",
  "rand 0.10.4",
  "sha2 0.11.3",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "tracing",
  "zeroize",
 ]
@@ -2206,7 +2206,7 @@ dependencies = [
  "rand 0.10.4",
  "snow",
  "static_assertions",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "tracing",
  "x25519-dalek",
  "zeroize",
@@ -2229,7 +2229,7 @@ dependencies = [
  "rand 0.10.4",
  "ring",
  "socket2",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "tokio",
  "tracing",
 ]
@@ -2299,7 +2299,7 @@ dependencies = [
  "ring",
  "rustls",
  "rustls-webpki",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "x509-parser",
  "yasna 0.6.0",
 ]
@@ -2327,7 +2327,7 @@ checksum = "308e4033fd1ac9312c827405d3bf568ae335a7d8248071dc7c75c8c0b64977f9"
 dependencies = [
  "futures",
  "libp2p-core",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "tracing",
  "yamux",
 ]
@@ -2534,7 +2534,7 @@ dependencies = [
  "log",
  "netlink-packet-core",
  "netlink-sys",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
 ]
 
 [[package]]
@@ -2963,7 +2963,7 @@ dependencies = [
  "asynchronous-codec",
  "bytes",
  "prost",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "unsigned-varint",
 ]
 
@@ -3024,7 +3024,7 @@ dependencies = [
  "rustc-hash",
  "rustls",
  "socket2",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "tokio",
  "tracing",
  "web-time",
@@ -3048,7 +3048,7 @@ dependencies = [
  "rustls",
  "rustls-pki-types",
  "slab",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "tinyvec",
  "tracing",
  "web-time",
@@ -3848,11 +3848,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.20"
+version = "2.0.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ec86235f5fcc2a73650310756d2ac5b138a5780bbbdfae3eeccec992c435ba4f"
+checksum = "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e"
 dependencies = [
- "thiserror-impl 2.0.20",
+ "thiserror-impl 2.0.21",
 ]
 
 [[package]]
@@ -3868,9 +3868,9 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.20"
+version = "2.0.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bc04cd3e1236dd4a98afca4569f2deb3f120e5422a4023be2cb683f8486292af"
+checksum = "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -4223,7 +4223,7 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2 0.11.3",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-checkpoint",
  "veridag-codec",
  "veridag-crypto",
@@ -4237,7 +4237,7 @@ dependencies = [
 name = "veridag-capabilities"
 version = "1.0.0"
 dependencies = [
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-codec",
  "veridag-crypto",
  "veridag-protocol-types",
@@ -4247,7 +4247,7 @@ dependencies = [
 name = "veridag-checkpoint"
 version = "1.0.0"
 dependencies = [
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-codec",
  "veridag-crypto",
  "veridag-protocol-types",
@@ -4280,7 +4280,7 @@ dependencies = [
 name = "veridag-codec"
 version = "1.0.0"
 dependencies = [
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
 ]
 
 [[package]]
@@ -4288,7 +4288,7 @@ name = "veridag-consensus"
 version = "1.0.0"
 dependencies = [
  "blake3",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-codec",
  "veridag-crypto",
  "veridag-dag",
@@ -4306,7 +4306,7 @@ dependencies = [
  "criterion",
  "ed25519-dalek",
  "getrandom 0.4.3",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-metrics",
  "veridag-protocol-types",
 ]
@@ -4315,7 +4315,7 @@ dependencies = [
 name = "veridag-da"
 version = "1.0.0"
 dependencies = [
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-codec",
  "veridag-crypto",
  "veridag-metrics",
@@ -4326,7 +4326,7 @@ dependencies = [
 name = "veridag-dag"
 version = "1.0.0"
 dependencies = [
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-codec",
  "veridag-crypto",
  "veridag-protocol-types",
@@ -4341,7 +4341,7 @@ dependencies = [
  "rand 0.10.4",
  "serde",
  "serde_json",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-checkpoint",
  "veridag-codec",
  "veridag-crypto",
@@ -4355,7 +4355,7 @@ dependencies = [
 name = "veridag-execution"
 version = "1.0.0"
 dependencies = [
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-capabilities",
  "veridag-codec",
  "veridag-crypto",
@@ -4384,7 +4384,7 @@ name = "veridag-industry"
 version = "1.0.0"
 dependencies = [
  "serde_json",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-codec",
  "veridag-crypto",
  "veridag-protocol-types",
@@ -4394,7 +4394,7 @@ dependencies = [
 name = "veridag-light-client"
 version = "1.0.0"
 dependencies = [
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-checkpoint",
  "veridag-codec",
  "veridag-crypto",
@@ -4407,7 +4407,7 @@ dependencies = [
 name = "veridag-merkle"
 version = "1.0.0"
 dependencies = [
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-crypto",
  "veridag-metrics",
  "veridag-protocol-types",
@@ -4417,7 +4417,7 @@ dependencies = [
 name = "veridag-metrics"
 version = "1.0.0"
 dependencies = [
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
 ]
 
 [[package]]
@@ -4431,7 +4431,7 @@ dependencies = [
  "quinn",
  "rcgen 0.14.10",
  "rustls",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "tokio",
  "tracing",
  "veridag-checkpoint",
@@ -4474,7 +4474,7 @@ dependencies = [
 name = "veridag-object-state"
 version = "1.0.0"
 dependencies = [
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-codec",
  "veridag-crypto",
  "veridag-merkle",
@@ -4515,7 +4515,7 @@ dependencies = [
  "hex",
  "reqwest",
  "serde_json",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-checkpoint",
  "veridag-codec",
  "veridag-crypto",
@@ -4530,7 +4530,7 @@ name = "veridag-stablecoin"
 version = "1.0.0"
 dependencies = [
  "rand 0.10.4",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-capabilities",
  "veridag-codec",
  "veridag-crypto",
@@ -4544,7 +4544,7 @@ name = "veridag-storage"
 version = "1.0.0"
 dependencies = [
  "sled",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-codec",
  "veridag-consensus",
  "veridag-crypto",
@@ -4576,7 +4576,7 @@ dependencies = [
 name = "veridag-transaction"
 version = "1.0.0"
 dependencies = [
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-capabilities",
  "veridag-codec",
  "veridag-crypto",
@@ -4588,7 +4588,7 @@ name = "veridag-wasm-runtime"
 version = "1.0.0"
 dependencies = [
  "anyhow",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-capabilities",
  "veridag-codec",
  "veridag-crypto",
@@ -4603,7 +4603,7 @@ version = "1.0.0"
 dependencies = [
  "hex",
  "serde",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "veridag-codec",
  "veridag-crypto",
  "veridag-protocol-types",
@@ -4881,7 +4881,7 @@ dependencies = [
  "pulley-interpreter",
  "smallvec",
  "target-lexicon",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "wasmparser 0.261.0",
  "wasmtime-environ",
  "wasmtime-internal-core",
@@ -5275,7 +5275,7 @@ dependencies = [
  "oid-registry",
  "ring",
  "rusticata-macros",
- "thiserror 2.0.20",
+ "thiserror 2.0.21",
  "time",
 ]
 
